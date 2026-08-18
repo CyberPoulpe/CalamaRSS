@@ -9,7 +9,7 @@ cd "$(dirname "$0")" || exit
 
 # --- CONFIGURATION ---
 URL="https://cvefeed.io/rssfeed/latest.xml"
-MOTS_CLES="Active Directory|Mahara|GLPI|Linux|Microsoft|gitlab|windows|debian|zabbix|matrix|KEYCLOAK|proxmox|VMWARE|SYNOLOGY|phpIPAM|BOOKSTACK"
+MOTS_CLES="Active Directory|GLPI|Linux|Microsoft|gitlab|windows|debian|zabbix|matrix|KEYCLOAK|proxmox|VMWARE|SYNOLOGY|phpIPAM|BOOKSTACK"
 OLD_FEED="calamrss_old.xml"
 NEW_FEED="calamrss_new.xml"
 
