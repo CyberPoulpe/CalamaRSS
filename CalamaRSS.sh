@@ -4,7 +4,7 @@ cd "$(dirname "$0")" || exit
 
 url="https://cvefeed.io/rssfeed/latest.xml"
 mot="Active Directory|GLPI|Microsoft|gitlab|debian|zabbix|KEYCLOAK|proxmox|VMWARE|SYNOLOGY|phpIPAM|BOOKSTACK|grafana|graylog|fortinet|IIS|"
-criticite="\|CRITICAL|\|HIGH"
+criticite="\|\s*(CRITICAL|HIGH)"
 old="ancien_feed.xml"
 new="nouveau_feed.xml"
 discord="https://discordapp.com/api/webhooks/XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" # a changer
@@ -14,7 +14,7 @@ curl -s "$url" > "$new"
 extraire_titre_et_lien() {
     cat "$1" | tr -d '\r\n' \
              | sed 's/<\/item>/<\/item>\n/g' \
-             | grep -iE "($mot|($criticite)" \
+             | grep -iE "($mot|$criticite)" \
              | sed -n 's/.*<title>\(.*\)<\/title>.*<link>\(.*\)<\/link>.*/\1|\2/p' \
              | sort
 }
