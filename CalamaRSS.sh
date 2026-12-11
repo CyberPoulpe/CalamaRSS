@@ -3,7 +3,7 @@
 cd "$(dirname "$0")" || exit
 
 url="https://cvefeed.io/rssfeed/latest.xml"
-mot="Active Directory|GLPI|Microsoft|gitlab|debian|zabbix|KEYCLOAK|proxmox|VMWARE|SYNOLOGY|phpIPAM|BOOKSTACK|grafana|graylog|fortinet|IIS|"
+mot="Active Directory|GLPI|Microsoft|gitlab|debian|zabbix|KEYCLOAK|proxmox|VMWARE|SYNOLOGY|phpIPAM|BOOKSTACK|grafana|graylog|fortinet|IIS"
 criticite="\|\s*(CRITICAL|HIGH)"
 old="ancien_feed.xml"
 new="nouveau_feed.xml"
